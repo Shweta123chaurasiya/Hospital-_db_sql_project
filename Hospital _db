@@ -1,0 +1,22 @@
+CREATE DATABASE IF NOT EXISTS hospital_db;
+
+USE hospital_db;
+
+DROP TABLE IF EXISTS patients;
+
+CREATE TABLE patients (
+    patient_id INT PRIMARY KEY AUTO_INCREMENT,
+    patient_name VARCHAR(50) NOT NULL,
+    age INT,
+    gender VARCHAR(10),
+    phone_number VARCHAR(15)
+);
+
+INSERT INTO patients
+(patient_name, age, gender, phone_number)
+VALUES
+('Shweta',24,'Female','9876543210'),
+('Amit',30,'Male','9988776655');
+
+SELECT * FROM patients;
+
